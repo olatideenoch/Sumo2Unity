@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-06-06T06:42:09.229178+01:00 by Eclipse SUMO sumo 1.25.0
+-->
+
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="../Sumo2Unity.net.xml"/>
+        <route-files value="../../Downloads/SUMO2Unity-main/SUMO2Unity-main/Scenario1/Sumo2Unity.rou.xml"/>
+        <additional-files value="../../Downloads/SUMO2Unity-main/SUMO2Unity-main/Scenario1/Sumo2Unity.add.xml"/>
+    </input>
+
+</sumoConfiguration>
